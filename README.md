@@ -1,5 +1,7 @@
 # Marvel Hub
 
+**Live:** https://marvel-hub-pearl.vercel.app
+
 An independent fan-made guide to Marvel films and series across studios and continuities. Marvel Hub is not affiliated with Marvel or its parent companies.
 
 ## What’s here
@@ -75,7 +77,7 @@ npm run lint
 npm run build
 ```
 
-Responsive breakpoints are designed for mobile (375px), tablet (768px), and desktop (1280px+). No Vercel project or GitHub remote is configured. Add one only after confirming the destination repository, credentials, Supabase project, and production contact details.
+Responsive breakpoints are designed for mobile (375px), tablet (768px), and desktop (1280px+). The app is deployed on Vercel at https://marvel-hub-pearl.vercel.app; connect the Git integration to auto-deploy on push.
 
 ## Screenshots
 
